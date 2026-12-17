@@ -2,7 +2,7 @@
 
 I'm a 1337 Coding School student in Morocco. I build backend services, work with Linux and Docker, and write systems projects in C and C++.
 
-**Open to a full-time software engineering internship:** six months preferred (four or five also work), remote from Morocco or based in Benguerir. I work in English and Arabic.
+**Open to a full-time software engineering internship:** six months preferred (four or five also work). I work in English and Arabic.
 
 ## Selected projects
 
