@@ -12,6 +12,6 @@ I'm a 1337 Coding School student in Morocco. I build backend services, work with
 | [Inception](https://github.com/DGankutsuou/inception) | Built an eight-service Docker Compose stack. Wrote Dockerfiles for each service using Debian Bookworm rather than prebuilt service images, and configured Nginx TLS, networking, persistent storage, and Docker secrets. |
 | [Webserver](https://github.com/ixchele/Webserver) | Implemented I/O multiplexing, connection I/O, and CGI integration with pipes for a team-built HTTP server in C++98. See the [networking](https://github.com/ixchele/Webserver/tree/main/src/network) and [CGI](https://github.com/ixchele/Webserver/tree/main/src/cgi) modules. |
 | [Minishell](https://github.com/ossamatouayri/Minishell) | Built a small Unix shell in C as a team project, working with processes, pipes, and redirections. |
-| [leetCP Debug](https://github.com/DGankutsuou/LeetCP-Debug) | Built an AI-assisted, local-only debugging exercise app. It gives learners a broken C, Python, or x86-64 assembly program to fix in a browser editor and checks the result against test cases. |
+| [leetCP Debug](https://github.com/DGankutsuou/LeetCP-Debug) | Fully vibe-coded with Antigravity. The local app runs no AI; it lets learners fix C, Python, and x86-64 assembly in a browser editor and checks their work against test cases. |
 
 **Tools I use:** C, C++98, JavaScript, Linux, Git, Fastify, Docker Compose, Nginx, Redis, MariaDB, and HashiCorp Vault.
